@@ -1,27 +1,49 @@
 <!doctype html>
-<html>
+<html lang="fr">
 <head>
   <meta charset="utf-8">
-  <title>Redirecting...</title>
+  <title>Télécharger Tap & Drink</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <script>
-    const androidUrl = "https://play.google.com/store/apps/details?id=APP_ID";
-    const iosUrl = "https://apps.apple.com/app/APP_ID";
+    const androidUrl = "https://play.google.com/store/apps/details?id=com.tapanddrink.app";
+    const iosUrl = "https://apps.apple.com/app/id6836738550";
 
     const ua = navigator.userAgent.toLowerCase();
 
     if (ua.includes("android")) {
-      window.location.href = androidUrl;
+      window.location.replace(androidUrl);
     } else if (/iphone|ipad|ipod/.test(ua)) {
-      window.location.href = iosUrl;
-    } else {
-      window.location.href = iosUrl;
+      window.location.replace(iosUrl);
     }
+    // Ordinateur (ou iPad en mode bureau) : pas de redirection, on affiche les deux liens.
   </script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      background: black;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
 </head>
 
 <body>
-  <p>Redirecting to Tap & Drink...</p>
+  <h1>Télécharger Tap & Drink</h1>
+
+  <a class="btn" href="https://apps.apple.com/app/id6836738550">App Store (iPhone)</a>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.tapanddrink.app">Google Play (Android)</a>
+
+  <p><a href="index.html">← Retour</a></p>
 </body>
 </html>

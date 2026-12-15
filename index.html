@@ -1,15 +1,20 @@
 <!doctype html>
-<html>
+<html lang="fr">
 <head>
   <meta charset="utf-8">
-  <title>Tap & Drink</title>
+  <title>Tap & Drink – Support</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tap & Drink : prenez les commandes de boissons de votre groupe en quelques taps. Aide, questions fréquentes et contact.">
 
   <style>
     body {
       font-family: Arial, sans-serif;
       text-align: center;
-      padding: 40px;
+      padding: 40px 20px;
+      margin: 0 auto;
+      max-width: 720px;
+      color: #222;
+      line-height: 1.5;
     }
 
     .btn {
@@ -22,8 +27,37 @@
       border-radius: 8px;
     }
 
-    .qr-section {
+    section {
       margin-top: 50px;
+    }
+
+    .support {
+      text-align: left;
+      background: #f5f5f7;
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+
+    .support h2,
+    .faq h2 {
+      text-align: center;
+    }
+
+    .email {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .faq {
+      text-align: left;
+    }
+
+    .faq h3 {
+      margin-bottom: 4px;
+    }
+
+    .faq p {
+      margin-top: 0;
     }
 
     .qr-section img {
@@ -45,24 +79,71 @@
 <body>
 
   <h1>Tap & Drink</h1>
-  <p>Get the app now</p>
+  <p>Prenez les commandes de boissons de votre groupe en quelques taps,<br>
+     et retrouvez un récapitulatif clair à montrer au bar.</p>
 
-  <a class="btn" href="go.html">📲 Download App</a>
-  <a class="btn" href="privacy.html">🔒 Privacy Policy</a>
+  <a class="btn" href="go.html">📲 Télécharger l'app</a>
+  <a class="btn" href="#support">✉️ Support</a>
+  <a class="btn" href="privacy.html">🔒 Confidentialité</a>
 
-  <!-- 🔽 QR CODE SECTION -->
-  <div class="qr-section">
-    <h2>Share the app</h2>
+  <!-- SUPPORT -->
+  <section id="support" class="support">
+    <h2>Support et contact</h2>
+    <p>Une question, un problème, une suggestion ? Écrivez-nous, nous répondons
+       généralement sous 48&nbsp;heures (jours ouvrables).</p>
+    <p class="email">
+      ✉️ <a href="mailto:tap.and.drink.appli@gmail.com?subject=Support%20Tap%20%26%20Drink">tap.and.drink.appli@gmail.com</a>
+    </p>
+    <p>Pour nous aider, indiquez si possible votre appareil (iPhone ou Android),
+       la version de l'app (visible dans <em>Réglages</em>) et une description du problème.</p>
+    <p lang="en"><em>Need help? Email us at
+       <a href="mailto:tap.and.drink.appli@gmail.com?subject=Tap%20%26%20Drink%20support">tap.and.drink.appli@gmail.com</a>
+       – we usually reply within 48 hours (business days).</em></p>
+  </section>
 
-    <img src="assets/qr.png" alt="Tap & Drink QR Code" />
+  <!-- FAQ -->
+  <section class="faq">
+    <h2>Questions fréquentes</h2>
+
+    <h3>Comment prendre une commande ?</h3>
+    <p>Choisissez une catégorie (Bière, Vin, Cocktail, Alcool, Soft, Autre) puis tapez
+       sur une boisson pour l'ajouter à la tournée. Tapez à nouveau pour augmenter la
+       quantité, ou utilisez les boutons – et +.</p>
+
+    <h3>Où voir le récapitulatif de la tournée ?</h3>
+    <p>Ouvrez la tournée depuis la barre du bas : les boissons sont regroupées par
+       catégorie, prêtes à être montrées ou lues au bar.</p>
+
+    <h3>Puis-je ajouter mes propres boissons ?</h3>
+    <p>Oui. Dans une catégorie, touchez « + Ajouter » pour créer une boisson avec son
+       nom, son icône et sa couleur. Vous pouvez aussi ajouter des boissons en favoris
+       avec le cœur.</p>
+
+    <h3>Faut-il un compte ou une connexion Internet ?</h3>
+    <p>Non. L'app fonctionne sans compte et hors ligne.</p>
+
+    <h3>Mes données sont-elles collectées ?</h3>
+    <p>Non. Vos commandes, favoris et boissons personnalisées restent uniquement sur
+       votre téléphone. Voir la <a href="privacy.html">politique de confidentialité</a>.</p>
+
+    <h3>J'ai perdu mes boissons personnalisées après une réinstallation</h3>
+    <p>Les données étant stockées uniquement sur l'appareil, elles sont effacées
+       lorsque l'app est désinstallée.</p>
+  </section>
+
+  <!-- QR CODE -->
+  <section class="qr-section">
+    <h2>Partager l'app</h2>
+
+    <img src="assets/qr.png" alt="QR code Tap & Drink" />
 
     <p class="subtitle">
-      Scan to download Tap & Drink
+      Scannez pour télécharger Tap & Drink
     </p>
-  </div>
+  </section>
 
   <p style="margin-top:40px; font-size:12px; color:gray;">
-    © Tap & Drink
+    © Tap & Drink · <a href="mailto:tap.and.drink.appli@gmail.com" style="color:gray;">tap.and.drink.appli@gmail.com</a>
   </p>
 
 </body>
